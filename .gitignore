@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Node / tooling (for future backend)
+node_modules/
+npm-debug.log*
+*.log
+
+# Environment
+.env
+.env.*

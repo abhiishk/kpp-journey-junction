@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KPP Journey Junction — Faith, Family & Sacred Journeys from Jaipur</title>
+  <meta name="description" content="KPP Journey Junction crafts faith-led pilgrimages, family voyages and journeys to new horizons across India — Char Dham, Kashi, Vaishno Devi and beyond. Guided by devotion, arranged with royal care from Jaipur." />
+  <meta name="theme-color" content="#360C17" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="KPP Journey Junction — Faith, Family & Sacred Journeys" />
+  <meta property="og:description" content="Faith-led pilgrimages, family voyages and horizons beyond. Char Dham, Kashi, Vaishno Devi and more — from Jaipur." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,400&family=Jost:wght@300..500&family=Noto+Serif+Devanagari:wght@400..600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <script>document.documentElement.className += " js";</script>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================ HEADER ============================ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="KPP Journey Junction — home">
+        <span class="brand__chip"><img class="brand__mark" src="assets/logo.png" alt="KPP Journey Junction logo" width="700" height="700" /></span>
+        <span class="brand__type">
+          <span class="brand__name">KPP Journey Junction</span>
+          <span class="brand__tag">Faith • Family • Horizons</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a class="nav__link" href="index.html" aria-current="page">Home</a>
+        <a class="nav__link" href="journeys.html">Journeys</a>
+        <a class="nav__link" href="about.html">About</a>
+        <a class="nav__link" href="contact.html">Contact</a>
+        <a class="btn btn--gold nav__mobile-cta" href="contact.html">Plan Your Yatra</a>
+      </nav>
+
+      <div class="header__cta">
+        <a class="btn btn--gold btn--nav-inline" href="contact.html">Plan Your Yatra</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <!-- ============================= HERO ============================= -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero__art" aria-hidden="true">
+        <div class="hero__glow"></div>
+        <div class="hero__skyline">
+          <svg viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="skyFill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#2A0913"/>
+                <stop offset="1" stop-color="#1A050C"/>
+              </linearGradient>
+              <filter id="win-glow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="2.2" result="b"/>
+                <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+
+            <g fill="url(#skyFill)">
+              <!-- left palace block with battlements -->
+              <path d="M0 320 V200 h30 v-14 h20 v14 h30 v-22 h20 v22 h30 v-14 h20 v14 h30 V320 Z"/>
+              <!-- chhatri (domed kiosk) left -->
+              <rect x="150" y="205" width="70" height="115"/>
+              <path d="M150 205 q35 -46 70 0 Z"/>
+              <rect x="181" y="150" width="8" height="20"/>
+              <circle cx="185" cy="150" r="6"/>
+              <!-- mid-left temple with shikhara -->
+              <rect x="250" y="170" width="96" height="150"/>
+              <path d="M256 170 Q298 40 340 170 Z"/>
+              <rect x="294" y="96" width="8" height="18"/>
+              <circle cx="298" cy="92" r="7"/>
+              <!-- arched gateway -->
+              <path d="M380 320 V150 h120 v170 Z"/>
+              <path d="M398 320 v-90 a42 42 0 0 1 84 0 v90 Z" fill="#12040A"/>
+              <path d="M436 118 l6 24 h-12 Z"/>
+              <!-- grand central temple (Hawa Mahal-like tiers) -->
+              <rect x="560" y="120" width="320" height="200"/>
+              <path d="M560 120 h320 l-24 -30 h-272 Z"/>
+              <path d="M600 90 h240 l-20 -26 h-200 Z"/>
+              <path d="M648 64 h144 l-18 -24 h-108 Z"/>
+              <path d="M690 40 Q720 -20 750 40 Z"/>
+              <rect x="716" y="8" width="8" height="16"/>
+              <circle cx="720" cy="6" r="6"/>
+              <!-- flanking minarets -->
+              <rect x="540" y="150" width="20" height="170"/>
+              <path d="M540 150 q10 -30 20 0 Z"/>
+              <rect x="880" y="150" width="20" height="170"/>
+              <path d="M880 150 q10 -30 20 0 Z"/>
+              <!-- right temple cluster -->
+              <rect x="940" y="185" width="90" height="135"/>
+              <path d="M946 185 Q985 80 1024 185 Z"/>
+              <rect x="981" y="118" width="8" height="16"/>
+              <circle cx="985" cy="114" r="6"/>
+              <!-- dome complex -->
+              <rect x="1060" y="210" width="150" height="110"/>
+              <path d="M1075 210 q60 -70 120 0 Z"/>
+              <rect x="1131" y="150" width="8" height="22"/>
+              <circle cx="1135" cy="150" r="8"/>
+              <!-- right chhatris + battlement -->
+              <rect x="1240" y="215" width="60" height="105"/>
+              <path d="M1240 215 q30 -40 60 0 Z"/>
+              <path d="M1320 320 V210 h30 v-14 h20 v14 h30 v-20 h20 v20 h20 V320 Z"/>
+            </g>
+
+            <!-- lit windows -->
+            <g fill="#F0C061">
+              <rect x="270" y="210" width="7" height="14" rx="1" filter="url(#win-glow)"/>
+              <rect x="290" y="210" width="7" height="14" rx="1"/>
+              <rect x="310" y="210" width="7" height="14" rx="1" filter="url(#win-glow)"/>
+              <rect x="600" y="160" width="9" height="18" rx="1.5" filter="url(#win-glow)"/>
+              <rect x="625" y="160" width="9" height="18" rx="1.5"/>
+              <rect x="650" y="160" width="9" height="18" rx="1.5" filter="url(#win-glow)"/>
+              <rect x="700" y="200" width="9" height="20" rx="1.5"/>
+              <rect x="725" y="200" width="9" height="20" rx="1.5" filter="url(#win-glow)"/>
+              <rect x="750" y="200" width="9" height="20" rx="1.5"/>
+              <rect x="820" y="160" width="9" height="18" rx="1.5" filter="url(#win-glow)"/>
+              <rect x="845" y="160" width="9" height="18" rx="1.5"/>
+              <rect x="1100" y="250" width="8" height="16" rx="1" filter="url(#win-glow)"/>
+              <rect x="1125" y="250" width="8" height="16" rx="1"/>
+              <rect x="1150" y="250" width="8" height="16" rx="1" filter="url(#win-glow)"/>
+              <rect x="960" y="225" width="7" height="15" rx="1"/>
+              <rect x="985" y="225" width="7" height="15" rx="1" filter="url(#win-glow)"/>
+            </g>
+          </svg>
+        </div>
+        <div class="hero__grain"></div>
+      </div>
+
+      <div class="container hero__inner hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow reveal is-in"><span class="deva">॥ श्री कृष्ण शरणम् ॥</span> · Faith • Family • Horizons</p>
+          <h1 class="display hero__title reveal is-in" data-delay="1">
+            Sacred journeys,<br /><em>crafted with</em> <span class="text-gold">devotion</span>.
+          </h1>
+          <p class="lead hero__sub reveal is-in" data-delay="2">
+            From the ghats of Kashi to the abodes of the Himalayas — pilgrimages, family voyages
+            and horizons beyond, guided by faith and arranged with royal care from Jaipur.
+          </p>
+          <div class="hero__cta reveal is-in" data-delay="3">
+            <a class="btn btn--gold" href="#journeys">Explore Sacred Journeys <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="#contact">Speak to a Travel Concierge</a>
+          </div>
+          <div class="hero__trust reveal is-in" data-delay="4" id="heroTrust"></div>
+        </div>
+
+        <div class="hero__portrait reveal is-in" data-delay="2">
+          <div class="hero__halo" id="heroMandala" aria-hidden="true"></div>
+          <div class="hero__portrait-frame">
+            <img class="hero__maharaj" src="assets/maharaj.png" alt="Shri Vishnu Sharan Das Ji Maharaj" width="900" height="900" />
+          </div>
+          <p class="hero__portrait-cap">Under the divine guidance of<b>Shri Vishnu Sharan Das Ji Maharaj</b></p>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#journeys" aria-label="Scroll to explore">
+        <span>Explore</span>
+        <span class="dot"></span>
+      </a>
+    </section>
+
+    <!-- ============================ STATS ============================ -->
+    <section class="stats" aria-label="By the numbers">
+      <div class="container">
+        <div class="stats__grid" id="statsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ========================== JOURNEYS =========================== -->
+    <section class="section" id="journeys" aria-labelledby="journeys-title">
+      <div class="container">
+        <div class="section-head is-centered reveal">
+          <p class="eyebrow is-centered">Sacred Journeys</p>
+          <h2 class="h2" id="journeys-title">Pilgrimages worth a lifetime</h2>
+          <p class="lead">Each yatra is designed around the darshan you seek — with heritage stays,
+            learned guides and every ritual arranged, so all that remains is devotion.</p>
+        </div>
+        <div class="journeys__grid" id="journeysGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================== PROMISE =========================== -->
+    <section class="section section--tint" id="promise" aria-labelledby="promise-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">The Yatra Promise</p>
+          <h2 class="h2" id="promise-title">The devotion is yours.<br />The details are ours.</h2>
+        </div>
+        <div class="pillars__grid" id="pillarsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ========================== ITINERARY ========================== -->
+    <section class="section itin" id="itinerary" aria-labelledby="itin-title">
+      <div class="container itin__wrap">
+        <aside class="itin__aside reveal">
+          <p class="eyebrow">A day-by-day yatra</p>
+          <h2 class="h2" id="itin-title" data-itin="title"></h2>
+          <p data-itin="intro"></p>
+          <div class="itin__facts" id="itinFacts"></div>
+          <a class="btn btn--gold" href="#contact">Request full itinerary <span class="arrow" aria-hidden="true">→</span></a>
+        </aside>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- ========================= DESTINATIONS ======================== -->
+    <section class="section" id="destinations" aria-labelledby="dest-title">
+      <div class="container">
+        <div class="section-head is-centered reveal">
+          <p class="eyebrow is-centered">Temple Circuits</p>
+          <h2 class="h2" id="dest-title">Where devotion takes you</h2>
+        </div>
+        <div class="dest__grid" id="destGrid"></div>
+      </div>
+    </section>
+
+    <!-- ========================== VOICES ============================= -->
+    <section class="section section--tint" id="voices" aria-labelledby="voices-title">
+      <div class="container">
+        <div class="section-head is-centered reveal">
+          <p class="eyebrow is-centered">Voices of Our Pilgrims</p>
+          <h2 class="h2" id="voices-title">Blessings, in their own words</h2>
+        </div>
+        <div class="quote-track" id="quoteTrack"></div>
+      </div>
+    </section>
+
+    <!-- ========================= HOW IT WORKS ======================== -->
+    <section class="section section--dark" aria-labelledby="steps-title">
+      <div class="container">
+        <div class="section-head is-centered reveal">
+          <p class="eyebrow is-centered">How It Works</p>
+          <h2 class="h2" id="steps-title">From intention to blessing</h2>
+        </div>
+        <div class="steps__grid" id="stepsGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================== CTA BAND ========================== -->
+    <section class="section cta-band" id="contact" aria-labelledby="cta-title">
+      <div class="cta-band__mandala" id="ctaMandala" aria-hidden="true"></div>
+      <div class="container">
+        <div class="reveal">
+          <div class="divider" style="margin-bottom:1.6rem" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 2c1.5 4 4 6 8 6-4 1-6 4-6 8-1-4-4-6-8-6 4-1 6-4 6-8Z"/></svg>
+          </div>
+          <h2 class="h2" id="cta-title">Begin your sacred journey</h2>
+          <p class="lead">Share the darshan in your heart and your preferred dates. Our Jaipur concierge
+            will craft a bespoke yatra for you — with no obligation.</p>
+          <div class="cta-band__actions">
+            <a class="btn btn--gold" id="ctaCall" href="#">Call our concierge</a>
+            <a class="btn btn--ghost" id="ctaMail" href="#">Enquire by email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ FOOTER ============================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brandcol">
+          <a class="brand" href="#top" aria-label="KPP Journey Junction — home">
+            <span class="brand__chip"><img class="brand__mark" src="assets/logo.png" alt="KPP Journey Junction logo" width="700" height="700" /></span>
+            <span class="brand__type">
+              <span class="brand__name">KPP Journey Junction</span>
+              <span class="brand__tag">Faith • Family • Horizons</span>
+            </span>
+          </a>
+          <p class="footer__blurb">Faith-led pilgrimages, family voyages and journeys to new horizons — crafted with devotion from the heart of Jaipur, under the divine guidance of Shri Vishnu Sharan Das Ji Maharaj.</p>
+          <div class="footer__social" id="footerSocial"></div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Journeys</h4>
+          <nav aria-label="Journeys" id="footerJourneys"></nav>
+        </div>
+
+        <div class="footer__col">
+          <h4>Company</h4>
+          <nav aria-label="Company">
+            <a href="about.html">About Us</a>
+            <a href="#promise">The Yatra Promise</a>
+            <a href="#voices">Pilgrim Voices</a>
+            <a href="journeys.html">All Journeys</a>
+            <a href="contact.html">Plan a Yatra</a>
+          </nav>
+        </div>
+
+        <div class="footer__col">
+          <h4>Reach Us</h4>
+          <ul class="footer__contact" id="footerContact"></ul>
+          <form class="footer__news" id="newsForm" aria-label="Newsletter signup">
+            <input type="email" id="newsEmail" placeholder="Receive yatra updates" aria-label="Email address" required />
+            <button type="submit" aria-label="Subscribe">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span id="year"></span> KPP Journey Junction · Made with devotion in Jaipur.</span>
+        <nav class="footer__legal" aria-label="Legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cancellation Policy</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
